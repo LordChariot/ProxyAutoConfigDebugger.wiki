@@ -1,7 +1,8 @@
 # Proxy Auto-Config Debugger
 Editor/Debugger for testing Proxy Auto-Config files.
 
- ![Screenshot 1](/docs/ScreenShot_1.png)
+![ScreenShot](https://github.com/LordChariot/ProxyAutoConfigDebugger/blob/master/docs/ScreenShot_1.png)
+
 
 Proxy Auto-Config Debugger is an interactive editor/debugger for Proxy Auto-Configuration (PAC) files. It lets you edit the JavaScript in the left pane, test, and see the results in the right pane.
 
