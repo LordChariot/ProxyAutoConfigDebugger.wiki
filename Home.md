@@ -1,4 +1,4 @@
-# Proxy Auto-Config Debugger
+# Proxy Auto-Config (PAC) Debugger
 Editor/Debugger for testing Proxy Auto-Config files.
 
 ![ScreenShot](https://github.com/LordChariot/ProxyAutoConfigDebugger/blob/master/docs/ScreenShot_1.png)
