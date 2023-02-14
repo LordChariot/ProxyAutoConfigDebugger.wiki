@@ -11,7 +11,8 @@ Proxy Auto-Config Debugger is an interactive editor/debugger for Proxy Auto-Conf
 - The Microsoft.JScript component built into .NET checks for syntax errors in the JavaScript as you are editing.
 - The right-pane Results uses the .NET WebBrowser control to actually execute the JavaScript when the Test button is clicked.
 
-
+## Demonstration Video
+https://youtu.be/By7ariNOMfM
 
 ## Version History
 - 1.0.1.0: Fixed bug with compiling JavaScript in the editor.
